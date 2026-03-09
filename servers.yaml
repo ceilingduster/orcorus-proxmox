@@ -1,0 +1,39 @@
+name: proxmox
+image: orcorus/proxmox:v1.0.0
+type: server
+meta:
+  category: infrastructure
+  tags:
+    - virtualization
+    - proxmox
+    - homelab
+about:
+  title: Proxmox VE
+  description: Manage Proxmox VE clusters — VMs, containers, nodes, storage, and tasks.
+  icon: https://marketplace.orcorus.com/static/logo.svg
+source:
+  project: https://github.com/ceilingduster/orcorus-integrations
+  branch: master
+config:
+  description: Configure the Proxmox VE MCP server
+  secrets:
+    - name: proxmox.api_token
+      env: API_TOKEN
+      example: "user@realm!tokenid=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+  env:
+    - name: HOST
+      description: Proxmox hostname or IP address
+      example: pve.example.com
+      required: true
+    - name: PORT
+      description: Proxmox API port
+      example: "8006"
+      required: true
+    - name: VERIFY_SSL
+      description: Set to 1 to enable TLS certificate verification
+      example: "0"
+      required: false
+    - name: TIMEOUT_S
+      description: HTTP request timeout in seconds
+      example: "30"
+      required: false

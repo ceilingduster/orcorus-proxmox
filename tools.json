@@ -1,0 +1,65 @@
+{
+  "tools": [
+    {"name": "proxmox_version", "description": "Get Proxmox VE API version and server build info"},
+
+    {"name": "proxmox_cluster_status", "description": "Get cluster status, nodes, and quorum"},
+    {"name": "proxmox_cluster_resources", "description": "List all cluster resources (VMs, containers, storage, nodes)"},
+    {"name": "proxmox_cluster_tasks", "description": "List recent cluster-wide tasks"},
+
+    {"name": "proxmox_list_nodes", "description": "List all nodes with status and resource summary"},
+    {"name": "proxmox_node_status", "description": "Get CPU, memory, uptime, and kernel info for a node"},
+    {"name": "proxmox_node_services", "description": "List system services on a node"},
+    {"name": "proxmox_node_rrd", "description": "Get RRD performance time-series data for a node"},
+    {"name": "proxmox_node_tasks", "description": "List recent tasks on a node"},
+
+    {"name": "proxmox_task_status", "description": "Get status of a task by UPID"},
+    {"name": "proxmox_task_log", "description": "Get log output of a task by UPID"},
+    {"name": "proxmox_task_stop", "description": "Stop / cancel a running task"},
+
+    {"name": "proxmox_list_vms", "description": "List all QEMU VMs on a node"},
+    {"name": "proxmox_vm_status", "description": "Get runtime status of a VM (running/stopped, CPU%, mem)"},
+    {"name": "proxmox_vm_config", "description": "Get hardware configuration of a VM"},
+    {"name": "proxmox_vm_start", "description": "Start a stopped VM"},
+    {"name": "proxmox_vm_stop", "description": "Immediately power-off a VM"},
+    {"name": "proxmox_vm_shutdown", "description": "Gracefully shut down a VM via ACPI"},
+    {"name": "proxmox_vm_reboot", "description": "Gracefully reboot a VM"},
+    {"name": "proxmox_vm_reset", "description": "Hard-reset a VM"},
+    {"name": "proxmox_vm_suspend", "description": "Suspend a running VM"},
+    {"name": "proxmox_vm_resume", "description": "Resume a suspended VM"},
+    {"name": "proxmox_vm_snapshot_list", "description": "List snapshots for a VM"},
+    {"name": "proxmox_vm_snapshot_create", "description": "Create a VM snapshot (optionally include RAM state)"},
+    {"name": "proxmox_vm_snapshot_rollback", "description": "Rollback a VM to a snapshot"},
+    {"name": "proxmox_vm_snapshot_delete", "description": "Delete a VM snapshot"},
+    {"name": "proxmox_vm_rrd", "description": "Get RRD performance time-series data for a VM"},
+
+    {"name": "proxmox_vm_agent_ping", "description": "Ping the QEMU guest agent to verify it is responsive"},
+    {"name": "proxmox_vm_agent_info", "description": "Get guest agent version and supported commands"},
+    {"name": "proxmox_vm_agent_osinfo", "description": "Get OS name, version, and kernel from inside the VM"},
+    {"name": "proxmox_vm_agent_network", "description": "Get network interfaces and IP addresses from inside the VM"},
+    {"name": "proxmox_vm_agent_fsinfo", "description": "Get filesystem mount points and usage from inside the VM"},
+    {"name": "proxmox_vm_exec", "description": "Start a command inside a VM via guest agent (non-blocking, returns PID)"},
+    {"name": "proxmox_vm_exec_status", "description": "Poll the result of a guest exec by PID (stdout/stderr decoded)"},
+    {"name": "proxmox_vm_exec_sync", "description": "Run a command inside a VM and wait for it to finish (returns stdout/stderr/exitcode)"},
+    {"name": "proxmox_vm_file_read", "description": "Read a file from inside a VM via the guest agent"},
+    {"name": "proxmox_vm_file_write", "description": "Write a file inside a VM via the guest agent"},
+
+    {"name": "proxmox_list_containers", "description": "List all LXC containers on a node"},
+    {"name": "proxmox_container_status", "description": "Get runtime status of an LXC container"},
+    {"name": "proxmox_container_config", "description": "Get configuration of an LXC container"},
+    {"name": "proxmox_container_start", "description": "Start a stopped LXC container"},
+    {"name": "proxmox_container_stop", "description": "Immediately stop an LXC container"},
+    {"name": "proxmox_container_shutdown", "description": "Gracefully shut down an LXC container"},
+    {"name": "proxmox_container_reboot", "description": "Reboot an LXC container"},
+    {"name": "proxmox_container_snapshot_list", "description": "List snapshots for an LXC container"},
+    {"name": "proxmox_container_snapshot_create", "description": "Create an LXC container snapshot"},
+    {"name": "proxmox_container_snapshot_rollback", "description": "Rollback an LXC container to a snapshot"},
+    {"name": "proxmox_container_rrd", "description": "Get RRD performance time-series data for an LXC container"},
+
+    {"name": "proxmox_list_storage", "description": "List storage pools (cluster-wide or per node)"},
+    {"name": "proxmox_storage_content", "description": "List disk images, ISOs, templates, and backups in a storage pool"},
+    {"name": "proxmox_storage_status", "description": "Get capacity and usage statistics for a storage pool"},
+
+    {"name": "proxmox_list_pools", "description": "List all resource pools in the cluster"},
+    {"name": "proxmox_pool_status", "description": "Get members and details of a resource pool"}
+  ]
+}
